@@ -1,0 +1,2 @@
+-- Intentionally empty. A script named "Health" here replaces Roblox's
+-- built-in regeneration, so only the Recovery stat heals the player.
